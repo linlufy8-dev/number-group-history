@@ -1,8 +1,8 @@
 {
   "source": "公開 39 樂合彩歷史資料 API（依台灣彩券公開開獎資訊彙整）",
   "sourceUrl": "https://lottery.timetable.tw/draws/39-le-he-cai",
-  "updatedAt": "2027-01-01T01:58:59.967Z",
-  "totalCount": 1564,
+  "updatedAt": "2027-01-02T02:07:27.364Z",
+  "totalCount": 1565,
   "records": [
     {
       "period": "111000001",
@@ -17206,6 +17206,17 @@
         20,
         30,
         36
+      ]
+    },
+    {
+      "period": "116000001",
+      "date": "2027-01-01",
+      "numbers": [
+        3,
+        5,
+        14,
+        19,
+        38
       ]
     }
   ]
